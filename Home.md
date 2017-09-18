@@ -6,7 +6,7 @@ Vi har utarbeidd til saman 50 [indikatorar](https://github.com/TilsynForUniverse
 
 # Kvar indikator bygger på
 
-ei dokumentert tolking av WCAG 2.0
+Ei dokumentert tolking av WCAG 2.0
 informasjon om kva som skal til for å oppfylle kvart enkelt suksesskriterium
 ei standardisert og detaljert testprosedyre
 fastsette malar for registrering av testdata
