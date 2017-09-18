@@ -2,9 +2,7 @@ Indikatorar for måling av universell utforming, vert brukte både ved tilsyn og
 
 # Om indikatorane
 
-Vi har utarbeidd til saman 50 indikatorar for å måle samsvar eller brot med dei 35 suksesskriteria i WCAG 2.0, som er obligatoriske etter forskrifta. Ei løysing for å samanstille data og statistikk frå indikatorarane, blir publisert så snart den er ferdig.
-
-Les meir om kva ein indikator er og kva desse kan brukast til. 
+Vi har utarbeidd til saman 50 [indikator](#indikator) for å måle samsvar eller brot med dei 35 suksesskriteria i WCAG 2.0, som er obligatoriske etter forskrifta. Ei løysing for å samanstille data og statistikk frå indikatorarane, blir publisert så snart den er ferdig.
 
 # Kvar indikator bygger på
 
