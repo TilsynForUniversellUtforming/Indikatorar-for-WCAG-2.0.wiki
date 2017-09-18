@@ -1,1 +1,1 @@
-Direktoratet for forvaltning og IKT (Difi) [uu.difi.no](http:/uu.difi.no)
+[Direktoratet for forvaltning og IKT (Difi) - Tilsyn for universell utforming](http:/uu.difi.no)
